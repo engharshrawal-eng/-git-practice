@@ -1,3 +1,12 @@
-Hello Git and GitHub!
+\## What I am learning
 
-"# -git-practice" 
+
+
+\- Git fundamentals
+
+\- Branching
+
+\- Collaboration
+
+\- Pull Requests
+
