@@ -1,3 +1,18 @@
-Hello Git and GitHub!
+\## Collaboration Practice
 
-"# -git-practice" 
+
+
+I am learning collaborative development using Git.
+
+
+
+Topics:
+
+\- Branching
+
+\- Commits
+
+\- Pull Requests
+
+\- Code Reviews
+
