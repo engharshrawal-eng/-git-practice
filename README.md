@@ -1,12 +1,18 @@
-\## What I am learning
+\## Collaboration Practice
 
 
 
-\- Git fundamentals
+I am learning collaborative development using Git.
+
+
+
+Topics:
 
 \- Branching
 
-\- Collaboration
+\- Commits
 
 \- Pull Requests
+
+\- Code Reviews
 
